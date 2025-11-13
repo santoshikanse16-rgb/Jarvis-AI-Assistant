@@ -17,7 +17,7 @@ import pywhatkit as kit
 import google.generativeai as genai
 
 # Configure API key
-genai.configure(api_key="AIzaSyDbIYVdfaNLa8Rbzdo-Bb_rp4pkTov-tV4")
+genai.configure(api_key="API KEY")
 
 
 from engine.helper import extract_yt_term, remove_words
